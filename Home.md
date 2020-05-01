@@ -4,9 +4,9 @@ PintOS-Project3
 Test Status
 -----------
 
-9 of 75 tests failed, or 66 of 75 tests passed.
+0 of 75 tests failed, or 75 of 75 tests passed.
 
-**Grade**: 88 / 100
+**Grade**: 100 / 100
 
 **Tests**:
 
@@ -64,8 +64,8 @@ Test Status
 - pass tests/userprog/multi-recurse
 - pass tests/userprog/multi-child-fd
 - pass tests/userprog/rox-simple
-- FAIL tests/userprog/rox-child
-- FAIL tests/userprog/rox-multichild
+- pass tests/userprog/rox-child
+- pass tests/userprog/rox-multichild
 - pass tests/userprog/bad-read
 - pass tests/userprog/bad-write
 - pass tests/userprog/bad-read2
@@ -73,15 +73,15 @@ Test Status
 - pass tests/userprog/bad-jump
 - pass tests/userprog/bad-jump2
 - pass tests/filesys/base/lg-create
-- FAIL tests/filesys/base/lg-full
+- pass tests/filesys/base/lg-full
 - pass tests/filesys/base/lg-random
-- FAIL tests/filesys/base/lg-seq-block
-- FAIL tests/filesys/base/lg-seq-random
+- pass tests/filesys/base/lg-seq-block
+- pass tests/filesys/base/lg-seq-random
 - pass tests/filesys/base/sm-create
-- FAIL tests/filesys/base/sm-full
-- FAIL tests/filesys/base/sm-random
-- FAIL tests/filesys/base/sm-seq-block
-- FAIL tests/filesys/base/sm-seq-random
+- pass tests/filesys/base/sm-full
+- pass tests/filesys/base/sm-random
+- pass tests/filesys/base/sm-seq-block
+- pass tests/filesys/base/sm-seq-random
 - pass tests/filesys/base/syn-read
 - pass tests/filesys/base/syn-remove
 - pass tests/filesys/base/syn-write
